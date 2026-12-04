@@ -7,7 +7,6 @@ import { defineConfig, globalIgnores } from "eslint/config";
 import { createRequire } from 'module';
 
 const require = createRequire(import.meta.url);
-
 export default defineConfig([
   globalIgnores([".next/", "out/", "build/", "dist/", "coverage/**", "next-env.d.ts"]),
 
